@@ -1,4 +1,5 @@
-### Pour résumer, voici la liste des templates tags que l’on va utiliser le plus régulièrement :
+##TEMPLATE TAGS
+Pour résumer, voici la liste des templates tags que l’on va utiliser le plus régulièrement :
 
 - the_title() : affiche le titre de l’article ou la page ;
 - the_content() : affiche le contenu, écrit depuis l’éditeur visuel (Gutenberg ou TinyMCE) ;
@@ -17,4 +18,9 @@
 Liste des templates tags :
 https://developer.wordpress.org/themes/references/list-of-template-tags/
 
-## Parfois, vous aurez besoin de récupérer la valeur sans directement l’afficher dans votre template, afin de la traiter en PHP. Si vous souhaitez récupérer la valeur du titre sans l’afficher par exemple, the_title() ne fonctionnera pas, il faudra alors utiliser sont équivalent get_the_title()
+## GET
+
+Parfois, vous aurez besoin de récupérer la valeur sans directement l’afficher dans votre template, afin de la traiter en PHP. Si vous souhaitez récupérer la valeur du titre sans l’afficher par exemple, the_title() ne fonctionnera pas, il faudra alors utiliser sont équivalent get_the_title()
+
+- Les fonctions en the_ affichent directement la donnée dans le template ;
+- Les fonctions en get_ la récupère sans l’afficher, en vue d’un traitement.
